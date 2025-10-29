@@ -843,113 +843,236 @@
             
             <article>
                 <main>
-                    <div class="content">
-                        <h1 id="html-classes" dir="ltr"><span style="white-space: pre-wrap;">HTML Classes</span></h1><hr><blockquote dir="ltr"><span style="white-space: pre-wrap;">HTML classes allow web developers to define blueprint and create and modify all elements which are formed from a given blueprint.</span></blockquote><hr><h2 id="let's-talk-about-the-class-attribute" dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Let's talk about the class attribute</span></h2><p dir="ltr"><span style="white-space: pre-wrap;">The class attribute serves the purpose of linking the html element to the logic (JavaScript) and the style sheet. We can access and modify the elements by referencing the class name defined in the class attribute.</span></p><h3 id="example" dir="ltr"><span style="white-space: pre-wrap;">Example</span></h3><p dir="ltr"><span style="white-space: pre-wrap;">In the following example we have three </span><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">&lt;div&gt;</span></code><span style="white-space: pre-wrap;"> elements with a class attribute with the value of "animal". All of the three </span><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">&lt;div&gt;</span></code><span style="white-space: pre-wrap;"> elements will be styled equally according to the .animal style:</span></p><div class="code-block"><div class="toolbar-cell"><div class="language-title">HTML</div><div><sl-copy-button value="<div class = &quot;animal&quot;>
-    <h2>Dog</h2>
-    <p>Dogs are good.</p>
+                   <div class="content">
+  <h1 id="html-classes" dir="ltr"><span style="white-space: pre-wrap;">HTML Classes</span></h1>
+  <hr>
+  <blockquote dir="ltr">
+    <span style="white-space: pre-wrap;">
+      HTML classes allow web developers to create reusable styling and behavior blueprints. By assigning a class to multiple elements, you can modify all of them at once through CSS or JavaScript, making your web pages more consistent and dynamic.
+    </span>
+  </blockquote>
+  <hr>
+
+  <h2 id="understanding-class" dir="ltr"><span style="white-space: pre-wrap;">Understanding the class attribute</span></h2>
+  <p dir="ltr" style="text-align: justify;">
+    <span style="white-space: pre-wrap;">
+      The <code>class</code> attribute assigns a specific label to HTML elements, allowing CSS to apply the same style rules and JavaScript to access or modify them easily. It helps organize large webpages by grouping related content under a shared identifier.
+    </span>
+  </p>
+
+  <h3 id="example" dir="ltr"><span style="white-space: pre-wrap;">Example</span></h3>
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">HTML</div>
+      <sl-copy-button value="<div class='animal'>
+  <h2>Dog</h2>
+  <p>Dogs are loyal.</p>
 </div>
 
-<div class = &quot;animal&quot;>
-    <h2>Cat</h2>
-    <p>Cats are not good.</p>
-</div>" copy-label="Copy to clipboard" success-label="The code is copied to clipboard"></sl-copy-button></div></div><div class="code-cell" style="height: 250.688px;"><div class="container"><pre class="shiki shiki-themes" style="background-color:#f1f5f9;--shiki-dark-bg:#0d1117;color:#1f2328;--shiki-dark:#e6edf3" tabindex="0"><code class="code-view"><span class="line" data-line="1"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">div class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"animal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="2"><span style="color:#CF222E;--shiki-dark:#FF7B72">    &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">h2</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span><span style="color:#0A3069;--shiki-dark:#A5D6FF">Dog</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&lt;/h2&gt;</span></span>
-<span class="line" data-line="3"><span style="color:#CF222E;--shiki-dark:#FF7B72">    &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">p</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span><span style="color:#0A3069;--shiki-dark:#A5D6FF">Dogs</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> are</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> good.</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#0A3069;--shiki-dark:#A5D6FF">/</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">p</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="4"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/div</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="5"></span>
-<span class="line" data-line="6"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">div class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"animal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="7"><span style="color:#CF222E;--shiki-dark:#FF7B72">    &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">h2</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span><span style="color:#0A3069;--shiki-dark:#A5D6FF">Cat</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&lt;/h2&gt;</span></span>
-<span class="line" data-line="8"><span style="color:#CF222E;--shiki-dark:#FF7B72">    &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">p</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span><span style="color:#0A3069;--shiki-dark:#A5D6FF">Cats</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> are</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> not</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> good.</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#0A3069;--shiki-dark:#A5D6FF">/</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">p</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="9"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/div</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span></code></pre></div></div></div><div class="code-block"><div class="toolbar-cell"><div class="language-title">CSS</div><div><sl-copy-button value=" <style>
-    .animal {
-        background-color: black;
-        color: yellow;
-        border: 2px solid white;
-        margin: 20px;
-        padding: 20px;
-    }
- </style>" copy-label="Copy to clipboard" success-label="The code is copied to clipboard"></sl-copy-button></div></div><div class="code-cell" style="height: 250.688px;"><div class="container"><pre class="shiki shiki-themes" style="background-color:#f1f5f9;--shiki-dark-bg:#0d1117;color:#1f2328;--shiki-dark:#e6edf3" tabindex="0"><code class="code-view"><span class="line" data-line="1"><span style="color:#CF222E;--shiki-dark:#FF7B72"> &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">style</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span></span>
-<span class="line" data-line="2"><span style="color:#953800;--shiki-dark:#FFA657">    .animal</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> {</span></span>
-<span class="line" data-line="3"><span style="color:#953800;--shiki-dark:#FFA657">        background-color:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> black</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="4"><span style="color:#953800;--shiki-dark:#FFA657">        color:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> yellow</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="5"><span style="color:#953800;--shiki-dark:#FFA657">        border:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> 2px</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> solid</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> white</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="6"><span style="color:#953800;--shiki-dark:#FFA657">        margin:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> 20px</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="7"><span style="color:#953800;--shiki-dark:#FFA657">        padding:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> 20px</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="8"><span style="color:#1F2328;--shiki-dark:#E6EDF3">    }</span></span>
-<span class="line" data-line="9"><span style="color:#CF222E;--shiki-dark:#FF7B72"> &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">/style</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span></span></code></pre></div></div></div><blockquote dir="ltr"><span style="white-space: pre-wrap;">Result</span></blockquote><div class="image-box-wrapper centered"><div class="image-box" style="width: 100%;"><img src="/_images/Classes/html-class-screen1.png" style="width: 100%; border-radius: var(--sl-border-radius-small); border: 1px solid var(--sl-color-neutral-300);"></div></div><blockquote dir="ltr"><span style="white-space: pre-wrap;">The class attribute can be used on any HTML element. The class name is case sensitive!</span></blockquote><h2 id="syntax-for-classes" dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Syntax for Classes</span></h2><p dir="ltr"><span style="white-space: pre-wrap;">To create a class; write a period </span><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">(.)</span></code><span style="white-space: pre-wrap;"> character, followed by a class name. Then, define the CSS properties within curly braces </span><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">{}</span></code></p><h2 id="multiple-classes" dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Multiple Classes</span></h2><p dir="ltr" style="text-align: justify;"><span style="white-space: pre-wrap;">HTML elements can belong to more than one class. To define multiple classes, separate the class names with a space, e.g. &lt;&lt; </span><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">class="mammal oviparous"</span></code><span style="white-space: pre-wrap;">&gt;&gt;. The element will be styled according to all the classes specified.</span></p><h3 id="example" dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Example</span></h3><p dir="ltr" style="text-align: justify;"><span style="white-space: pre-wrap;">In the following example, the first &lt;</span></p><h3 id="greater-element-belongs-to-both-the-&quot;mammal&quot;-class-and-also-to-the-&quot;oviparous&quot;-class-and-will-get-the-style-from-both-of-the-classes:" dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">&gt; element belongs to both the "</span><code spellcheck="false" style="white-space: pre-wrap;"><span class="text-code">mammal</span></code><span style="white-space: pre-wrap;">" class and also to the "oviparous" class, and will get the style from both of the classes:</span></h3><div class="code-block"><div class="toolbar-cell"><div class="language-title">HTML</div><div><sl-copy-button value="<h3 class = &quot;mammal oviparous&quot;> 
-    Platypus 
-</h3>
-<h3 class = &quot;mammal&quot;>
-    Dogs
-</h3>
-<h3 class = &quot;oviparous&quot;>
-    Frogs
-</h3>
-   " copy-label="Copy to clipboard" success-label="The code is copied to clipboard"></sl-copy-button></div></div><div class="code-cell" style="height: 275.875px;"><div class="container"><pre class="shiki shiki-themes" style="background-color:#f1f5f9;--shiki-dark-bg:#0d1117;color:#1f2328;--shiki-dark:#e6edf3" tabindex="0"><code class="code-view"><span class="line" data-line="1"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">h3 class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"mammal oviparous"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> </span></span>
-<span class="line" data-line="2"><span style="color:#953800;--shiki-dark:#FFA657">    Platypus</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> </span></span>
-<span class="line" data-line="3"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/h</span><span style="color:#CF222E;--shiki-dark:#FF7B72">3&gt;</span></span>
-<span class="line" data-line="4"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">h3 class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"mammal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="5"><span style="color:#953800;--shiki-dark:#FFA657">    Dogs</span></span>
-<span class="line" data-line="6"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/h</span><span style="color:#CF222E;--shiki-dark:#FF7B72">3&gt;</span></span>
-<span class="line" data-line="7"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">h3 class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"oviparous"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="8"><span style="color:#953800;--shiki-dark:#FFA657">    Frogs</span></span>
-<span class="line" data-line="9"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/h</span><span style="color:#CF222E;--shiki-dark:#FF7B72">3&gt;</span></span>
-<span class="line" data-line="10"><span style="color:#1F2328;--shiki-dark:#E6EDF3">   </span></span></code></pre></div></div></div><div class="code-block"><div class="toolbar-cell"><div class="language-title">CSS</div><div><sl-copy-button value="<style>
-    .mammal {
-       background-color: black;
-       color: yellow;
-       padding: 20px;
-     } 
-     
-     .oviparous {
-       text-align: center;
-     }
- </style>" copy-label="Copy to clipboard" success-label="The code is copied to clipboard"></sl-copy-button></div></div><div class="code-cell" style="height: 301.062px;"><div class="container"><pre class="shiki shiki-themes" style="background-color:#f1f5f9;--shiki-dark-bg:#0d1117;color:#1f2328;--shiki-dark:#e6edf3" tabindex="0"><code class="code-view"><span class="line" data-line="1"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">style</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="2"><span style="color:#953800;--shiki-dark:#FFA657">    .mammal</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> {</span></span>
-<span class="line" data-line="3"><span style="color:#953800;--shiki-dark:#FFA657">       background-color:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> black</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="4"><span style="color:#953800;--shiki-dark:#FFA657">       color:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> yellow</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="5"><span style="color:#953800;--shiki-dark:#FFA657">       padding:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> 20px</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="6"><span style="color:#1F2328;--shiki-dark:#E6EDF3">     } </span></span>
-<span class="line" data-line="7"><span style="color:#1F2328;--shiki-dark:#E6EDF3">     </span></span>
-<span class="line" data-line="8"><span style="color:#953800;--shiki-dark:#FFA657">     .oviparous</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> {</span></span>
-<span class="line" data-line="9"><span style="color:#953800;--shiki-dark:#FFA657">       text-align:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> center</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="10"><span style="color:#1F2328;--shiki-dark:#E6EDF3">     }</span></span>
-<span class="line" data-line="11"><span style="color:#CF222E;--shiki-dark:#FF7B72"> &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">/style</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span></span></code></pre></div></div></div><blockquote dir="ltr"><span style="white-space: pre-wrap;">Result:</span></blockquote><div class="image-box-wrapper centered"><div class="image-box" style="width: 100%;"><img src="/_images/Classes/html-class-screen3.png" style="width: 100%; border-radius: var(--sl-border-radius-small); border: 1px solid var(--sl-color-neutral-300);"></div></div><h2 id="same-class-can-be-shared-by-different-elements" dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">Same class can be shared by different elements</span></h2><blockquote dir="ltr"><span style="white-space: pre-wrap;">Example</span></blockquote><div class="code-block"><div class="toolbar-cell"><div class="language-title">HTML</div><div><sl-copy-button value="<h1 class = &quot;animal&quot;> 
-    Whale
-</h1>
-<h2 class = &quot;animal&quot;>
-    Elephant
-</h2>
-<p class = &quot;animal&quot;>
-    Fox
-</p>
-<h5 class = &quot;animal&quot;>
-    Ant
-</h5>" copy-label="Copy to clipboard" success-label="The code is copied to clipboard"></sl-copy-button></div></div><div class="code-cell" style="height: 326.25px;"><div class="container"><pre class="shiki shiki-themes" style="background-color:#f1f5f9;--shiki-dark-bg:#0d1117;color:#1f2328;--shiki-dark:#e6edf3" tabindex="0"><code class="code-view"><span class="line" data-line="1"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">h1 class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"animal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3"> </span></span>
-<span class="line" data-line="2"><span style="color:#953800;--shiki-dark:#FFA657">    Whale</span></span>
-<span class="line" data-line="3"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/h</span><span style="color:#CF222E;--shiki-dark:#FF7B72">1&gt;</span></span>
-<span class="line" data-line="4"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">h2 class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"animal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="5"><span style="color:#953800;--shiki-dark:#FFA657">    Elephant</span></span>
-<span class="line" data-line="6"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/h</span><span style="color:#CF222E;--shiki-dark:#FF7B72">2&gt;</span></span>
-<span class="line" data-line="7"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">p class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"animal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="8"><span style="color:#953800;--shiki-dark:#FFA657">    Fox</span></span>
-<span class="line" data-line="9"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/p</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="10"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">h5 class = </span><span style="color:#0A3069;--shiki-dark:#A5D6FF">"animal"</span><span style="color:#CF222E;--shiki-dark:#FF7B72">&gt;</span></span>
-<span class="line" data-line="11"><span style="color:#953800;--shiki-dark:#FFA657">    Ant</span></span>
-<span class="line" data-line="12"><span style="color:#CF222E;--shiki-dark:#FF7B72">&lt;</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">/h</span><span style="color:#CF222E;--shiki-dark:#FF7B72">5&gt;</span></span></code></pre></div></div></div><div class="code-block"><div class="toolbar-cell"><div class="language-title">CSS</div><div><sl-copy-button value=" <style>
- .animal {
-    background-color: black;
-    color: yellow;
-    padding: 10px;
-  } 
- </style>" copy-label="Copy to clipboard" success-label="The code is copied to clipboard"></sl-copy-button></div></div><div class="code-cell" style="height: 200.312px;"><div class="container"><pre class="shiki shiki-themes" style="background-color:#f1f5f9;--shiki-dark-bg:#0d1117;color:#1f2328;--shiki-dark:#e6edf3" tabindex="0"><code class="code-view"><span class="line" data-line="1"><span style="color:#CF222E;--shiki-dark:#FF7B72"> &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">style</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span></span>
-<span class="line" data-line="2"><span style="color:#953800;--shiki-dark:#FFA657"> .animal</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> {</span></span>
-<span class="line" data-line="3"><span style="color:#953800;--shiki-dark:#FFA657">    background-color:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> black</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="4"><span style="color:#953800;--shiki-dark:#FFA657">    color:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> yellow</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="5"><span style="color:#953800;--shiki-dark:#FFA657">    padding:</span><span style="color:#0A3069;--shiki-dark:#A5D6FF"> 10px</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">;</span></span>
-<span class="line" data-line="6"><span style="color:#1F2328;--shiki-dark:#E6EDF3">  } </span></span>
-<span class="line" data-line="7"><span style="color:#CF222E;--shiki-dark:#FF7B72"> &lt;</span><span style="color:#953800;--shiki-dark:#FFA657">/style</span><span style="color:#1F2328;--shiki-dark:#E6EDF3">&gt;</span></span></code></pre></div></div></div><blockquote dir="ltr"><span style="white-space: pre-wrap;">Result</span></blockquote><div class="image-box-wrapper centered"><div class="image-box" style="width: 100%;"><img src="/_images/Classes/html-class-screen4.png" style="width: 100%; border-radius: var(--sl-border-radius-small); border: 1px solid var(--sl-color-neutral-300);"></div></div><div class="callout-box-wrapper"><div class="callout-box" style="background-color: var(--sl-color-emerald-50); border: 1px solid var(--sl-color-emerald-200);"><div class="callout-box-icon"><sl-icon name="check2-circle" style="color: var(--sl-color-emerald-400);"></sl-icon></div><div class="callout-box-content" style="color: var(--sl-color-emerald-600);"><h3 id="that's-all-for-this-lesson-see-you-next-one." dir="ltr" style="text-align: start;"><span style="white-space: pre-wrap;">That's all for this lesson, see you next one.</span></h3></div></div></div>
-                    </div>
+<div class='animal'>
+  <h2>Cat</h2>
+  <p>Cats are playful.</p>
+</div>" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+&lt;div class="animal"&gt;
+  &lt;h2&gt;Dog&lt;/h2&gt;
+  &lt;p&gt;Dogs are loyal.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="animal"&gt;
+  &lt;h2&gt;Cat&lt;/h2&gt;
+  &lt;p&gt;Cats are playful.&lt;/p&gt;
+&lt;/div&gt;
+      </code></pre>
+    </div>
+  </div>
+
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">CSS</div>
+      <sl-copy-button value=".animal {
+  background-color: black;
+  color: yellow;
+  border: 2px solid white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+.animal {
+  background-color: black;
+  color: yellow;
+  border: 2px solid white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+      </code></pre>
+    </div>
+  </div>
+
+  <h2 id="syntax-for-classes" dir="ltr"><span style="white-space: pre-wrap;">Syntax for Classes</span></h2>
+  <p dir="ltr">
+    <span style="white-space: pre-wrap;">
+      To define a class in CSS, start the selector with a period (<b>.</b>) followed by the class name, then specify the styles between curly braces.
+    </span>
+  </p>
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">CSS</div>
+      <sl-copy-button value=".classname {
+  property: value;
+}" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+.classname {
+  property: value;
+}
+      </code></pre>
+    </div>
+  </div>
+
+  <h2 id="multiple-classes" dir="ltr"><span style="white-space: pre-wrap;">Multiple Classes</span></h2>
+  <p dir="ltr">
+    <span style="white-space: pre-wrap;">
+      You can assign multiple classes to a single HTML element by separating class names with spaces. The element will receive styles from all listed classes.
+    </span>
+  </p>
+
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">HTML</div>
+      <sl-copy-button value="<p class='highlight large-text'>Welcome to HTML Classes</p>" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+&lt;p class="highlight large-text"&gt;Welcome to HTML Classes&lt;/p&gt;
+      </code></pre>
+    </div>
+  </div>
+
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">CSS</div>
+      <sl-copy-button value=".highlight {
+  color: red;
+}
+.large-text {
+  font-size: 22px;
+}" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+.highlight {
+  color: red;
+}
+.large-text {
+  font-size: 22px;
+}
+      </code></pre>
+    </div>
+  </div>
+
+  <h2 id="same-class-reuse" dir="ltr"><span style="white-space: pre-wrap;">Same Class Reuse</span></h2>
+  <p dir="ltr">
+    <span style="white-space: pre-wrap;">
+      The same class name can be reused by different elements like headings, paragraphs, or divs. All of them will share identical styling.
+    </span>
+  </p>
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">HTML</div>
+      <sl-copy-button value="<h1 class='animal'>Whale</h1>
+<h2 class='animal'>Elephant</h2>
+<p class='animal'>Fox</p>" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+&lt;h1 class="animal"&gt;Whale&lt;/h1&gt;
+&lt;h2 class="animal"&gt;Elephant&lt;/h2&gt;
+&lt;p class="animal"&gt;Fox&lt;/p&gt;
+      </code></pre>
+    </div>
+  </div>
+
+  <h2 id="javascript-usage" dir="ltr"><span style="white-space: pre-wrap;">Using Classes in JavaScript</span></h2>
+  <p dir="ltr">
+    <span style="white-space: pre-wrap;">
+      JavaScript can access and modify elements using their class name. You can use <code>getElementsByClassName()</code> or <code>querySelectorAll()</code> to select elements with a specific class.
+    </span>
+  </p>
+
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">JavaScript</div>
+      <sl-copy-button value="const boxes = document.getElementsByClassName('animal');
+for (let b of boxes) {
+  b.style.borderColor = 'orange';
+}" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+const boxes = document.getElementsByClassName('animal');
+for (let b of boxes) {
+  b.style.borderColor = 'orange';
+}
+      </code></pre>
+    </div>
+  </div>
+
+  <h2 id="bem" dir="ltr"><span style="white-space: pre-wrap;">BEM Naming Convention</span></h2>
+  <p dir="ltr">
+    <span style="white-space: pre-wrap;">
+      BEM stands for Block Element Modifier — a structured way of naming CSS classes to make large projects more organized and readable.
+    </span>
+  </p>
+
+  <div class="code-block">
+    <div class="toolbar-cell"><div class="language-title">HTML</div>
+      <sl-copy-button value="<div class='card card--highlight'>
+  <h3 class='card__title'>Welcome</h3>
+  <p class='card__desc'>Reusable components make design consistent.</p>
+</div>" copy-label="Copy" success-label="Copied!"></sl-copy-button>
+    </div>
+    <div class="code-cell" style="background-color:#1e1e1e;color:#d4d4d4;padding:10px;border-radius:8px;">
+      <pre style="margin:0;white-space:pre-wrap;"><code>
+&lt;div class="card card--highlight"&gt;
+  &lt;h3 class="card__title"&gt;Welcome&lt;/h3&gt;
+  &lt;p class="card__desc"&gt;Reusable components make design consistent.&lt;/p&gt;
+&lt;/div&gt;
+      </code></pre>
+    </div>
+  </div>
+
+  <h2 id="naming-tips" dir="ltr"><span style="white-space: pre-wrap;">Class Naming Tips</span></h2>
+  <ul>
+    <li>Use meaningful and descriptive names (e.g., <code>header-title</code>, <code>main-container</code>).</li>
+    <li>Use lowercase letters with hyphens (<code>main-nav</code>).</li>
+    <li>Avoid spaces, numbers at start, or special symbols.</li>
+    <li>For large projects, follow conventions like <b>BEM</b> for scalability.</li>
+  </ul>
+
+  <h2 id="summary" dir="ltr"><span style="white-space: pre-wrap;">Summary</span></h2>
+  <p dir="ltr" style="text-align: justify;">
+    <span style="white-space: pre-wrap;">
+      HTML classes connect the design (CSS) and interactivity (JavaScript) of a webpage. They allow developers to apply uniform styles, reuse patterns, and maintain cleaner, more flexible code. With conventions like BEM and careful naming, you can build large, well-structured sites easily.
+    </span>
+  </p>
+
+  <div class="callout-box-wrapper">
+    <div class="callout-box" style="background-color: var(--sl-color-emerald-50); border: 1px solid var(--sl-color-emerald-200);">
+      <div class="callout-box-icon">
+        <sl-icon name="check2-circle" style="color: var(--sl-color-emerald-400);"></sl-icon>
+      </div>
+      <div class="callout-box-content" style="color: var(--sl-color-emerald-600);">
+        <h3 dir="ltr" style="text-align:start;">
+          <span style="white-space: pre-wrap;">
+            That’s all for HTML Classes — you now know how to style, organize, and even script your elements using the power of class attributes.
+          </span>
+        </h3>
+      </div>
+    </div>
+  </div>
+</div>
+
                 </main>
                 <div class="footer">
                     <div class="content">
